@@ -52,8 +52,8 @@ This sequence diagram pertains to the User Story (User Story 1 and 2) of a Custo
 
 ### `Original Design`
 
-![](https://github.com/samarthjadia/Software-Engineering-Final-Project/blob/main/Images/CoffeeMaker_Login_Wireframe.png)  
+![](https://github.com/samarthjadia/Software-Engineering-Final-Project/blob/main/Images/CoffeeMaker_Login_Wireframe_Updated.png)
 
 ### `Updated Design`
 
-![](https://github.com/samarthjadia/Software-Engineering-Final-Project/blob/main/Images/CoffeeMaker_Login_Wireframe_Updated.png)
+None
