@@ -14,7 +14,7 @@ Upon logging into the website as a customer and selecting the option to pickup o
 ## `Class Diagram`
 
 ### `Original Design`
-![](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-4/blob/development/Images/CoffeeMaker_PickupOrders_Backend_StaticDiagram.png?raw=true)
+![](https://github.com/samarthjadia/Software-Engineering-Final-Project/blob/main/Images/CoffeeMaker_PickupOrders_Backend_StaticDiagram.png?raw=true)
 
 ### `Updated Design Elements`
 * 1: We made a slight change of naming conventions in this design. The slight change consists of changing the name of the method that handles the "/orders/status/{fulfilled}" endpoint from getUnfulfilledOrders(...) to getFulfillingOrders(...). The functionality of the method itself has remained unchanged.
@@ -25,7 +25,7 @@ Upon logging into the website as a customer and selecting the option to pickup o
 ## `Sequence Diagram`
 
 ### `Original Design`
-![](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-4/blob/development/Images/PickupOrder_SequenceDiagram.png?raw=true)
+![](https://github.com/samarthjadia/Software-Engineering-Final-Project/blob/main/Images/PickupOrder_SequenceDiagram.png?raw=true)
 
 ### `Updated Design Elements`
 * No elements have been updated as of iteration 2A. The static design above is version 1.0.
@@ -36,4 +36,4 @@ Upon logging into the website as a customer and selecting the option to pickup o
 # `Frontend Design Elements`
 
 ## `User Roles Flow Map`
-![](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-4/blob/main/Images/Pick%20Up%20Order%20Flow%20Map.png)
+![](https://github.com/samarthjadia/Software-Engineering-Final-Project/blob/main/Images/Pick%20Up%20Order%20Flow%20Map.png)
