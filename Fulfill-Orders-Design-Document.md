@@ -41,7 +41,6 @@ Upon logging into the website as a staff and selecting the option to fulfill an 
 ### `Original Design`
 
 ![](https://github.com/samarthjadia/Software-Engineering-Final-Project/blob/main/Images/CoffeeMaker_FulfillOrders_Wireframe.png)
-https://wireframe.cc/nRCNam
 
 ### `Updated Design`
 
