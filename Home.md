@@ -1,1 +1,1 @@
-Welcome to the Software-Engineering-Final-Project wiki!
+Welcome to the Self-Service-Kiosk wiki!
